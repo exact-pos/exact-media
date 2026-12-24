@@ -6,3 +6,6 @@
 - ig05 · restaurant · owner doesn't know if a popular dish really makes money → every dish costed from its ingredients
 - ig07 · restaurant · waiter loses the paper order, customer asks three times and leaves → order taken on the tablet reaches the kitchen in a second
 - ig08 · restaurant · drawer is 200 EGP short at closing, turns out it was the ice nobody mentioned → every payout from the drawer is logged and the shift closes on the exact amount
+- ig09 · pharmacy · customer brings back a box that expired two months ago, shelf not checked since Ramadan → every batch saved with its expiry date and an alert before it expires
+- ig10 · clinic · follow-up patient, nobody knows what the doctor prescribed last time, paper file buried in the cupboard → each patient's file and prescriptions in front of the doctor in a second
+- ig11 · cafe · internet cuts out at rush hour, cashier switches to paper and customers don't know if they paid → selling keeps working offline and everything syncs when the internet is back
