@@ -9,3 +9,6 @@
 - ig09 · pharmacy · customer brings back a box that expired two months ago, shelf not checked since Ramadan → every batch saved with its expiry date and an alert before it expires
 - ig10 · clinic · follow-up patient, nobody knows what the doctor prescribed last time, paper file buried in the cupboard → each patient's file and prescriptions in front of the doctor in a second
 - ig11 · cafe · internet cuts out at rush hour, cashier switches to paper and customers don't know if they paid → selling keeps working offline and everything syncs when the internet is back
+- ig12 · market · cashier weighs cheese and works out the price with a pen, customer reads "1.5 kilo", queue grows → the scale prints a barcode label and the cashier just scans it
+- ig13 · clinic · phone never stops, two patients booked the same 6 o'clock slot by phone → patients book from their phone and it lands in today's schedule
+- ig14 · restaurant · customers waving for the menu for 15 minutes, waiter has 3 tables, they threaten to order delivery → QR menu on every table, guest browses and orders from his phone
